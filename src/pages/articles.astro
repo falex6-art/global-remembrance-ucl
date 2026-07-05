@@ -3,24 +3,30 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
-  <nav style="padding:20px;">
-    <a href="/" style="margin-right:15px;">Home</a>
-    <a href="/about" style="margin-right:15px;">About</a>
-    <a href="/articles" style="margin-right:15px;">Articles</a>
-    <a href="/events" style="margin-right:15px;">Events</a>
-    <a href="/join" style="margin-right:15px;">Join</a>
+  <header>
+    <h1>Articles</h1>
+  </header>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/articles">Articles</a>
+    <a href="/events">Events</a>
+    <a href="/join">Join</a>
     <a href="/contact">Contact</a>
   </nav>
 
-  <main style="padding:40px 20px;max-width:800px;margin:auto;">
-    <h1>Articles</h1>
-    <p>Welcome to our articles section, where we publish insights, reflections, and analyses from our members and guest speakers.</p>
+  <main>
+    <div class="article-card">
+        <h3>Memory and Conflict in the 21st Century</h3>
+        <p><small>July 5, 2026</small></p>
+        <p>An exploration of how modern conflicts reshape our collective historical consciousness.</p>
+    </div>
 
-    <div style="margin-top: 40px;">
-        <h3>Example Article Title</h3>
-        <p>Published on July 5, 2026</p>
-        <p>Short snippet of the article goes here...</p>
-        <a href="/articles/example-article">Read more</a>
+    <div class="article-card">
+        <h3>The Role of Testimony in Academic Research</h3>
+        <p><small>June 15, 2026</small></p>
+        <p>A look at how first-person survivor testimonies provide unique historical insights.</p>
     </div>
   </main>
 </Layout>

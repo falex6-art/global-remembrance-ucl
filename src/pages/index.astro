@@ -3,20 +3,35 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
-  <nav style="padding:20px;">
-    <a href="/" style="margin-right:15px;">Home</a>
-    <a href="/about" style="margin-right:15px;">About</a>
-    <a href="/articles" style="margin-right:15px;">Articles</a>
-    <a href="/events" style="margin-right:15px;">Events</a>
-    <a href="/join" style="margin-right:15px;">Join</a>
+  <header>
+    <h1>Global Remembrance Society</h1>
+    <p>University College London</p>
+  </header>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/articles">Articles</a>
+    <a href="/events">Events</a>
+    <a href="/join">Join</a>
     <a href="/contact">Contact</a>
   </nav>
 
-  <header style="padding:80px 20px;max-width:900px;margin:auto;">
-    <h1 style="font-size:48px;">Global Remembrance Society</h1>
-
-    <p style="font-size:20px;opacity:0.85;line-height:1.6;">
-      The first UCL society dedicated to the duty of remembrance, which we hope to cultivate through discussions, visits, conferences, movie and documentary screenings as well as testimonies.
+  <main>
+    <h2>Advancing the Duty of Remembrance</h2>
+    <p>
+      The Global Remembrance Society is the first UCL society dedicated to the duty of remembrance.
+      We believe that actively engaging with the past is essential for understanding our present
+      and shaping a more informed future.
     </p>
-  </header>
+
+    <section>
+        <h3>Latest Insights</h3>
+        <div class="article-card">
+            <h4>Memory and Conflict in the 21st Century</h4>
+            <p><small>July 5, 2026</small></p>
+            <p>An exploration of how modern conflicts reshape our collective historical consciousness.</p>
+        </div>
+    </section>
+  </main>
 </Layout>
